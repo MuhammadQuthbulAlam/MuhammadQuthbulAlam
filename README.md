@@ -6,7 +6,7 @@
 
 # Muhammad Quthbul Alam
 
-**Mobile & Web Developer · Flutter · React · Node.js**
+**Mobile & Web Developer · React · Node.js**
 
 <br/>
 
