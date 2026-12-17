@@ -6,7 +6,7 @@
 
 # Muhammad Quthbul Alam
 
-**Mobile & Web Developer · React · Node.js**
+**Full Stack Web Developer**
 
 <br/>
 
