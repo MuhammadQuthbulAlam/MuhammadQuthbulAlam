@@ -30,7 +30,7 @@
 
 ### ▸ Languages & Tools
 
-<img src="https://skillicons.dev/icons?i=vscode,git,dart,js,react,nodejs,php,python,postgresql,mysql,&theme=dark&perline=15"/>
+<img src="https://skillicons.dev/icons?i=vscode,git,js,react,nodejs,php,python,postgresql,mysql,&theme=dark&perline=15"/>
 
 <br/><br/>
 
